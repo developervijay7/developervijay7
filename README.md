@@ -6,7 +6,7 @@
 
 ### I am a Full Stack Developer from India. I love to work on TALL Stack.
 
-- 🔭 I’m currently working on [CollegeFind](https://collegefind.in?utm_source=github), [Digifolio](https://digifolio.in?utm_source=github), [Laravel-Icons](https://laravel-icons.com?utm_source=github), [Laravel-QuickStart](https://laravel-quickstart.com?utm_source=github), [BLocator Business Search](https://www.blocator.in?utm_source=github)
+- 🔭 I’m currently working on [CollegeFind](https://collegefind.in?utm_source=github), [Digifolio](https://digifolio.in?utm_source=github), [Laravel-Icons](https://laravel-icons.com?utm_source=github), [Laravel-QuickStart](https://laravel-quickstart.com?utm_source=github), [BLocator Business Search](https://www.blocator.in?utm_source=github),  [Attrix  Technologies](https://attrixtech.com?utm_source=github),  [Thrumble](https://thrumble.online?utm_source=github),  [Konect](https://konect.co.in?utm_source=github)
 
 - 🌱 I’m currently learning **[TailwindCSS](), [AlpineJS](), [Laravel](), [Livewire]()**
 
